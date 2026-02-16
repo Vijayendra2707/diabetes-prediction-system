@@ -1,0 +1,30 @@
+Diabetes Prediction System
+
+### 🚀 Overview
+An end-to-end Machine Learning web application built to predict the probability of a patient having diabetes based on diagnostic measurements. This project features a class-balanced Random Forest classifier trained on health data, wrapped in an interactive, real-time Streamlit user interface.
+
+### 🏗️ Tech Stack
+* **Machine Learning:** Scikit-learn (Random Forest Classifier)
+* **Data Processing:** Pandas, NumPy
+* **Frontend/Deployment:** Streamlit
+* **Language:** Python 3.x
+
+### ⚡ Features
+* **Real-time Prediction:** Users can input diagnostic metrics (e.g., Glucose, BMI, Age) and get immediate risk assessments.
+* **Probabilistic Evaluation:** Outputs not just a binary result, but the underlying probability score for better risk interpretation.
+* **Robust ML Pipeline:** Includes comprehensive data cleaning, feature engineering, and model serialization (`model.pkl`).
+
+### 📂 Project Structure
+```text
+diabetes-prediction-system/
+│
+├── data/
+│   └── diabetes.csv          # Raw dataset
+│
+├── models/
+│   └── model.pkl             # Serialized Random Forest model
+│
+├── app.py                    # Streamlit web application frontend
+├── train_model.py            # Script for data processing and model training
+├── requirements.txt          # Minimal dependencies to run the app
+└── README.md                 # Project documentation
